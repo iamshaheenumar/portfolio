@@ -12,9 +12,10 @@ export default function Hero() {
           I take products from first component to production.
         </h1>
         <p className="mb-9 max-w-[640px] text-[19px] leading-relaxed text-body">
-          I&apos;m Shaheen Umar, a founding frontend engineer with 8+ years across insurance, gifting and
-          government platforms. I own the design system, the delivery pipeline and the servers behind them,
-          and I&apos;m now building AI-powered features into the products I ship.
+          I&apos;m Shaheen Umar, a product-focused engineer with 8+ years across insurance, gifting and
+          government platforms. As a founding frontend engineer, I own the design system, the delivery
+          pipeline and the servers behind them, and I&apos;m now building AI-powered features into the
+          products I ship.
         </p>
         <div className="flex flex-wrap gap-3">
           <a href="#contact" className="rounded-full bg-accent px-[26px] py-[15px] text-[15px] font-medium text-white hover:bg-[#2148E0]">
