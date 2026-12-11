@@ -2,24 +2,27 @@ import type { Config } from "tailwindcss";
 
 const config: Config = {
   content: [
-    "./pages/**/*.{js,ts,jsx,tsx,mdx}",
     "./components/**/*.{js,ts,jsx,tsx,mdx}",
     "./app/**/*.{js,ts,jsx,tsx,mdx}",
   ],
   theme: {
     extend: {
       fontFamily: {
-        serif: ["DM Serif Display", "serif"],
-        mono: ["DM Mono", "monospace"],
-        sans: ["Outfit", "sans-serif"],
+        sans: ["Inter", "system-ui", "sans-serif"],
+        display: ["Space Grotesk", "sans-serif"],
+        mono: ["JetBrains Mono", "monospace"],
       },
       colors: {
-        bg: "#0a0a08",
-        surface: "#121210",
-        accent: "#c8f060",
-        accent2: "#60c8f0",
-        muted: "#7a7870",
-        border: "rgba(255,255,255,0.07)",
+        paper: "#F7F7F5",
+        ink: "#0E0F12",
+        body: "#3E424B",
+        muted: "#4A4E57",
+        line: "#D9DAD4",
+        chip: "#C9CAC4",
+        card: "#E2E3DD",
+        accent: "#2F5BFF",
+        night: "#2C2F36",
+        dim: "#A9ADB6",
       },
     },
   },

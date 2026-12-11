@@ -1,8 +1,10 @@
 export default function Footer() {
   return (
-    <footer className="px-8 md:px-16 py-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-2 font-mono text-[11px] text-muted">
-      <span>© {new Date().getFullYear()} Shaheen Umar</span>
-      <span>Senior Frontend Engineer · Dubai, UAE</span>
+    <footer className="bg-ink">
+      <div className="mx-auto flex max-w-[1200px] flex-wrap justify-between gap-3 px-8 pb-10 pt-6 font-mono text-xs text-dim">
+        <span>© {new Date().getFullYear()} Shaheen Umar</span>
+        <span>Senior Frontend Engineer · Dubai, UAE</span>
+      </div>
     </footer>
   );
 }

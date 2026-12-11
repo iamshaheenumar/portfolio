@@ -1,13 +1,12 @@
 # Shaheen Umar — Portfolio
 
-A modern portfolio website built with Next.js 14, TypeScript, Tailwind CSS, and Framer Motion.
+A modern portfolio website built with Next.js 14, TypeScript and Tailwind CSS.
 
 ## Tech Stack
 
 - **Next.js 14** — App Router
 - **TypeScript** — Type safety
 - **Tailwind CSS** — Utility-first styling
-- **Framer Motion** — Animations & transitions
 
 ## Getting Started
 
@@ -30,9 +29,8 @@ shaheen-portfolio/
 │   ├── layout.tsx        # Root layout with metadata
 │   └── page.tsx          # Main page
 ├── components/
-│   ├── Cursor.tsx        # Custom animated cursor
 │   ├── Nav.tsx           # Sticky navigation
-│   ├── Hero.tsx          # Hero section with floating cards
+│   ├── Hero.tsx          # Hero section with current role card
 │   ├── Stats.tsx         # Stats strip
 │   ├── Experience.tsx    # Work history timeline
 │   ├── Skills.tsx        # Skills grid
