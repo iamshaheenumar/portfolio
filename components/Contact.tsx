@@ -1,37 +1,37 @@
-import { contact } from "@/lib/data";
+import CopyEmail from "@/components/CopyEmail";
+import Prompt from "@/components/Prompt";
+import { contact, intro } from "@/lib/data";
 
-const links = [
-  { label: contact.email, href: `mailto:${contact.email}` },
-  { label: "LinkedIn", href: contact.linkedin },
-  { label: "GitHub", href: contact.github },
-];
+const shown = (url: string) => url.replace(/^https:\/\/(www\.linkedin\.com\/)?/, "");
 
 export default function Contact() {
   return (
-    <section id="contact" className="bg-ink text-paper">
-      <div className="mx-auto flex max-w-[1200px] flex-wrap justify-between gap-12 px-8 pb-12 pt-24">
-        <div className="min-w-0 flex-[999_1_520px]">
-          <h2 className="mb-5 font-display text-[clamp(40px,5vw,64px)] font-semibold leading-[1.02] tracking-[-0.035em]">
-            Let&apos;s build something that ships.
-          </h2>
-          <p className="max-w-[560px] text-lg leading-relaxed text-[#C3C6CD]">
-            Based in Dubai. Open to senior and lead frontend roles, product engineering and forward deployed or AI
-            solutions work.
-          </p>
-        </div>
-        <div className="flex flex-[1_1_280px] flex-col gap-3.5 text-[17px]">
-          {links.map((l) => (
-            <a
-              key={l.href}
-              href={l.href}
-              target={l.href.startsWith("http") ? "_blank" : undefined}
-              rel={l.href.startsWith("http") ? "noreferrer" : undefined}
-              className="border-b border-night py-4 hover:text-[#8FA8FF]"
-            >
-              {l.label}
+    <section id="contact">
+      <Prompt>/contact</Prompt>
+      <div className="perm">
+        <b>Do you want to build something that ships?</b>
+        <p>I&apos;m based in Dubai, and open to {intro.lookingFor}.</p>
+        <ol>
+          <li>
+            <a href={`mailto:${contact.email}`}>
+              1. Yes, email me <span>{contact.email}</span>
             </a>
-          ))}
-        </div>
+            <CopyEmail email={contact.email} />
+          </li>
+          <li>
+            <a href={contact.linkedin} target="_blank" rel="noreferrer">
+              2. Yes, on LinkedIn <span>{shown(contact.linkedin)}</span>
+            </a>
+          </li>
+          <li>
+            <a href={contact.github} target="_blank" rel="noreferrer">
+              3. Show me the code first <span>{shown(contact.github)}</span>
+            </a>
+          </li>
+          <li>
+            <a href="#top">4. Not yet, take me back to the top</a>
+          </li>
+        </ol>
       </div>
     </section>
   );

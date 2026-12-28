@@ -1,12 +1,12 @@
 # Shaheen Umar — Portfolio
 
-A modern portfolio website built with Next.js 14, TypeScript and Tailwind CSS.
+My portfolio, laid out as a coding agent's terminal session. Built with Next.js 14 and TypeScript.
 
 ## Tech Stack
 
 - **Next.js 14** — App Router
 - **TypeScript** — Type safety
-- **Tailwind CSS** — Utility-first styling
+- **Plain CSS** — One stylesheet with custom properties for the dark and light looks
 
 ## Getting Started
 
@@ -25,27 +25,29 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 ```
 shaheen-portfolio/
 ├── app/
-│   ├── globals.css       # Global styles & Tailwind
-│   ├── layout.tsx        # Root layout with metadata
+│   ├── globals.css       # All styles
+│   ├── layout.tsx        # Root layout, fonts and metadata
 │   └── page.tsx          # Main page
 ├── components/
-│   ├── Nav.tsx           # Sticky navigation
-│   ├── Hero.tsx          # Hero section with current role card
-│   ├── Stats.tsx         # Stats strip
-│   ├── Experience.tsx    # Work history timeline
-│   ├── Skills.tsx        # Skills grid
-│   ├── Contact.tsx       # Contact section
-│   └── Footer.tsx        # Footer
+│   ├── Session.tsx       # Header, command line, questions and view switching
+│   ├── Welcome.tsx       # Welcome box
+│   ├── PixelName.tsx     # Pixel lettering
+│   ├── About.tsx         # Intro and stats
+│   ├── Work.tsx          # Jobs as added lines
+│   ├── Projects.tsx      # Side projects
+│   ├── Skills.tsx        # Toolbox squares
+│   ├── Contact.tsx       # Contact prompt
+│   └── ShortVersion.tsx  # The plain one-page view
 ├── lib/
-│   └── data.ts           # All portfolio content (edit here!)
-├── tailwind.config.ts
+│   ├── data.ts           # All portfolio content (edit here!)
+│   └── session.ts        # Commands and prewritten answers
 ├── tsconfig.json
 └── package.json
 ```
 
 ## Customization
 
-All content lives in `lib/data.ts` — edit your experience, skills, stats, and contact info there. No need to touch component files for content updates.
+Experience, skills, stats and contact info live in `lib/data.ts`. The answers to typed questions are prewritten in `lib/session.ts`, and no AI is called.
 
 ## Build for Production
 

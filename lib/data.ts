@@ -1,10 +1,22 @@
+export const intro = {
+  headline: "I take products from first component to production.",
+  lead: "Product-focused Senior Frontend Engineer in Dubai, building AI-powered features into the products I ship.",
+  about: [
+    "I'm Shaheen Umar, a product-focused engineer with 8+ years across insurance, gifting and government platforms.",
+    "As a founding frontend engineer, I own the design system, the delivery pipeline and the servers behind them, and I'm now building AI-powered features into the products I ship.",
+  ],
+  short:
+    "Product-focused engineer with 8+ years across insurance, gifting and government platforms. I take products from first component to production, and I'm now building AI-powered features into the products I ship.",
+  education: "B.Tech in Computer Science",
+  lookingFor: "senior and lead frontend roles, product engineering, and forward deployed or AI solutions work",
+};
+
 export const now = {
-  title: "Founding Frontend Engineer at Clinch Tech",
+  title: "Now at Clinch Tech",
   points: [
-    "Frontend lead across 16 client-facing projects",
-    "Shared React design system on Storybook",
-    "CI/CD and Linux production infrastructure",
-    "AI-powered features inside insurance workflows",
+    "Founding Frontend Engineer",
+    "Lead across 16 client-facing projects",
+    "AI-powered features in insurance workflows",
   ],
 };
 
@@ -17,73 +29,138 @@ export const stats = [
 
 export const experiences = [
   {
-    period: "Sep 2023 to present",
     company: "Clinch Tech",
-    role: "Senior Frontend Engineer · Founding Frontend Engineer",
-    description:
-      "Built the frontend from scratch and now lead it across 16 projects for insurance and health clients. I designed the shared React component library (Vite library mode, Storybook 8, SCSS Modules, Changesets, GitHub Packages), set up Playwright end-to-end testing, and own deployment to production, dev and demo through GitHub Actions, Nginx and PM2. I lead junior developers, work with teammates in India and Saudi Arabia, run the company's GitHub organization, and build AI-powered features into our products.",
-    tags: ["Next.js", "React 19", "TypeScript", "Design systems", "GitHub Actions", "Playwright", "LLM features"],
+    period: "Sep 2023 to present",
+    role: "Senior Frontend Engineer, Founding Frontend Engineer",
+    added: [
+      "Built the frontend from scratch, and now lead it across 16 projects for insurance and health clients",
+      "Designed the shared React component library, with Storybook 8, Vite library mode, SCSS Modules, Changesets and GitHub Packages",
+      "Set up Playwright end-to-end testing",
+      "Own deployment to production, dev and demo through GitHub Actions, Nginx and PM2",
+      "Lead junior developers, and work with teammates in India and Saudi Arabia",
+      "Run the company's GitHub organization",
+      "Build AI-powered features into our products",
+    ],
+    tags: "Next.js, React 19, TypeScript, design systems, LLM features",
   },
   {
-    period: "Feb 2022 to Feb 2024",
     company: "YouGotAGift",
-    role: "Associate Engineering Lead · Senior Frontend Engineer",
-    description:
-      "Led frontend projects on a B2B rewards platform making $1M+ a month for 2,500+ corporate clients, including a multi-brand white-label gift card platform. Built bulk gift card disbursal, unit testing pipelines and production monitoring with Sentry.",
-    tags: ["Next.js", "AngularJS", "GraphQL", "Redux Toolkit", "Jest", "Sentry"],
+    period: "Feb 2022 to Feb 2024",
+    role: "Associate Engineering Lead, Senior Frontend Engineer",
+    added: [
+      "Led frontend projects on a B2B rewards platform making $1M+ a month for 2,500+ corporate clients",
+      "Worked on a multi-brand white-label gift card platform",
+      "Built bulk gift card disbursal",
+      "Built unit testing pipelines, and production monitoring with Sentry",
+    ],
+    tags: "Next.js, AngularJS, GraphQL, Redux Toolkit, Jest, Sentry",
   },
   {
-    period: "Mar 2019 to Feb 2022",
     company: "Times World Information Technology",
+    period: "Mar 2019 to Feb 2022",
     role: "Frontend Developer",
-    description:
-      "Built bespoke D3.js data visualizations, progressive web apps, and a document management platform with complex editing for Dubai Government departments.",
-    tags: ["React", "D3.js", "PWA", "Government"],
+    added: [
+      "Built bespoke D3.js data visualizations and progressive web apps",
+      "Built a document management platform with complex editing for Dubai Government departments",
+    ],
+    tags: "React, D3.js, PWA",
   },
   {
-    period: "Apr 2017 to Mar 2019",
     company: "UL Technology Solutions",
+    period: "Apr 2017 to Mar 2019",
     role: "Associate Software Engineer",
-    description:
-      "One of a 20+ person team on an online bus booking platform serving 10,000+ concurrent users. Adopted React early, mentored junior developers and shipped PWA push notifications.",
-    tags: ["React", "PWA", "High traffic"],
+    added: [
+      "Worked in a 20+ person team on an online bus booking platform serving 10,000+ concurrent users",
+      "Adopted React early, and mentored junior developers",
+      "Shipped PWA push notifications",
+    ],
+    tags: "React, PWA, high traffic",
   },
 ];
 
-export const projects = [
+export type Project = {
+  name: string;
+  kind: string;
+  description: string;
+  short: string;
+  stack: string;
+  href: string | null;
+  /** Shown as a ticked checklist. Leave empty to show the block chart instead. */
+  steps: string[];
+};
+
+export const projects: Project[] = [
   {
-    kicker: "Personal finance · AI",
     name: "Trace",
+    kind: "personal finance, AI",
     description:
-      "Reads bank statements with a two-step pipeline: an LLM works out each bank's format once, then saved regex rules parse every statement after that at no ongoing cost.",
-    stack: "Next.js · Supabase · LLMs · Playwright",
-    href: null as string | null,
+      "Reads bank statements without paying for AI every time. Once it knows how a bank lays out its statements, parsing the next one costs nothing.",
+    short: "Reads bank statements, using AI once per bank",
+    stack: "Next.js, Supabase, LLMs, Playwright",
+    href: null,
+    steps: [
+      "An LLM works out each bank's format once",
+      "The rules it finds are saved",
+      "Saved rules parse every statement after that",
+    ],
   },
   {
-    kicker: "Expense tracker · PWA",
     name: "Huddle",
-    description:
-      "The expense tracker I use every day. Apple Pay payments log themselves through an iPhone Wallet automation, with per-user keys kept in a vault.",
-    stack: "Next.js · Supabase",
+    kind: "expense tracker, PWA",
+    description: "The expense tracker I use every day. Apple Pay payments log themselves.",
+    short: "Expense tracker that logs Apple Pay payments by itself",
+    stack: "Next.js, Supabase",
     href: "https://github.com/iamshaheenumar/huddle-web-app",
+    steps: [
+      "I pay with Apple Pay",
+      "An iPhone Wallet automation picks it up",
+      "Huddle logs it, with per-user keys kept in a vault",
+    ],
   },
   {
-    kicker: "Open source · Data viz",
     name: "React D3 responsive chart",
-    description:
-      "A responsive curved area chart built with React and D3 that redraws cleanly at any screen size.",
-    stack: "React · D3.js · styled-components",
+    kind: "open source",
+    description: "A responsive curved area chart built with React and D3 that redraws cleanly at any screen size.",
+    short: "Open source responsive area chart",
+    stack: "React, D3.js, styled-components",
     href: "https://github.com/iamshaheenumar/react-d3-responsive-chart",
+    steps: [],
   },
 ];
 
 export const skills = [
-  { name: "Frameworks", items: "TypeScript, React 19, Next.js App Router and Server Components, Vue, Angular" },
-  { name: "Design systems and UI", items: "Storybook, design tokens, Figma to code, Tailwind, shadcn/ui, SCSS Modules, accessibility" },
-  { name: "Data and state", items: "GraphQL, REST, WebSockets and SSE, React Query, Redux Toolkit, Zustand, D3.js" },
-  { name: "Testing and quality", items: "Playwright, Cypress, Jest, React Testing Library, TDD, Sentry, Core Web Vitals" },
-  { name: "Delivery and infrastructure", items: "GitHub Actions, Jenkins, Vercel, AWS S3 and CloudFront, Linux with Nginx and PM2, Turborepo" },
-  { name: "Backend and AI", items: "Node.js APIs, Next.js server actions, Supabase and Postgres, OAuth and OIDC, LLM features, Claude Code" },
+  {
+    name: "Frameworks",
+    items: ["TypeScript", "React 19", "Next.js App Router", "Server Components", "Vue", "Angular"],
+  },
+  {
+    name: "Design systems and UI",
+    items: ["Storybook", "design tokens", "Figma to code", "Tailwind", "shadcn/ui", "SCSS Modules", "accessibility"],
+  },
+  {
+    name: "Data and state",
+    items: ["GraphQL", "REST", "WebSockets", "SSE", "React Query", "Redux Toolkit", "Zustand", "D3.js"],
+  },
+  {
+    name: "Testing and quality",
+    items: ["Playwright", "Cypress", "Jest", "React Testing Library", "TDD", "Sentry", "Core Web Vitals"],
+  },
+  {
+    name: "Delivery and infrastructure",
+    items: ["GitHub Actions", "Jenkins", "Vercel", "AWS S3", "CloudFront", "Linux", "Nginx", "PM2", "Turborepo"],
+  },
+  {
+    name: "Backend and AI",
+    items: [
+      "Node.js APIs",
+      "Next.js server actions",
+      "Supabase",
+      "Postgres",
+      "OAuth and OIDC",
+      "LLM features",
+      "Claude Code",
+    ],
+  },
 ];
 
 export const contact = {
