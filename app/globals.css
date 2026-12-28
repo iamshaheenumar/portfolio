@@ -592,6 +592,10 @@ input {
   padding: 0;
   caret-color: var(--hot);
 }
+/* The line above and below the field turns coral on focus instead. */
+input:focus-visible {
+  outline: 0;
+}
 input::placeholder {
   color: var(--dim);
   opacity: 1;
